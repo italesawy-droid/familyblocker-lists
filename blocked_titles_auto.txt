@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles_auto.txt
 # Auto-generated flat automatic titles.
-# Updated: 2026-12-05 10:47:16 UTC
+# Updated: 2026-12-06 10:35:10 UTC
 # Do not edit manually. Use blocked_titles_manual.txt, blocked_titles_allowlist.txt, or blocked_genres_disabled.txt.
 
 1-900 1994
@@ -663,7 +663,7 @@ Blue Film Woman
 Blue Is the Warmest Colour
 Blue Jeans
 Blue Money
-Blue Movie
+Blue movie
 Blue Velvet
 Boarder: Dangerous Cohabitation
 Boarding House
@@ -5196,7 +5196,7 @@ Young Older Sister-in-Law 2
 Young Older Sister-in-Law 3
 Young Sister and the Secret Deal
 Young Sister-in-law
-Young Sister-In-Law 2
+Young Sister-in-law 2
 Young Sister-in-law 3
 Young Sister-In-Law 4
 Young Sister-in-Law 5
@@ -5248,8 +5248,6 @@ Zoom In: Rape Apartments
 Zoom Up: Rape Site
 Zuma: Tales of a Sexual Gladiator
 과외 선생님과 색 밝히는 가족
-관계 : 형수와 딸
-관계 : 형수와 딸 무삭제
 나쁜 섹스 : 그놈에게 당한 날
 남친깨기전에빨리빼!
 내 아들의 여자들
@@ -5271,7 +5269,6 @@ Zuma: Tales of a Sexual Gladiator
 젊은 며느리
 젊은 며느리 무삭제판
 착한 엄마 2 무삭제
-착한 친구 누나
 착한 친구아내 무삭제
 친구 엄마:섹스하던 날
 친구 엄마들의 맛
