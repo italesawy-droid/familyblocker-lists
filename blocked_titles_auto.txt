@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles_auto.txt
 # Auto-generated flat automatic titles.
-# Updated: 2026-12-08 13:17:27 UTC
+# Updated: 2026-12-09 14:56:40 UTC
 # Do not edit manually. Use blocked_titles_manual.txt, blocked_titles_allowlist.txt, or blocked_genres_disabled.txt.
 
 1-900 1994
@@ -147,6 +147,7 @@ A Surrogate Father
 A Suspicious Employee
 A Taste of Black: The Women Who Cry Out
 A Thick Married Woman Who Came Back Without Forgetting
+A Thousand Pleasures
 A Trailer Park Taboo
 A Unique Movie
 A Very Debauched Girl
@@ -1104,7 +1105,7 @@ Dev.D 2009
 Deviance
 Deviant Wife
 Deviation
-Devil In The Flesh
+Devil in the Flesh
 Devotion
 Diakopes stin Ydra
 Dial Love for Murder
@@ -3617,7 +3618,7 @@ Sex Demon Human 1 - Estrous Cycle
 Sex, Demons and Death
 Sex Demons: Ghosts Obsessed With Sex
 Sex Detective Hatenashi
-Sex Detective Nana: The Phantom of the Sauna
+Sex Detective Nana: The Phantom Of The Sauna
 Sex Doll: Her Temperature
 Sex Door Neighbors
 Sex Dreams Report
@@ -5195,10 +5196,10 @@ Young Older Sister-in-Law
 Young Older Sister-in-Law 2
 Young Older Sister-in-Law 3
 Young Sister and the Secret Deal
-Young Sister In Law
+Young Sister-in-law
 Young Sister-in-law 2
-Young Sister-in-Law 3
-Young Sister In Law 4
+Young Sister-in-law 3
+Young Sister-In-Law 4
 Young Sister-in-Law 5
 Young Sister-in-law: Unbearable Taste - Director's Cut
 Young Specialist
