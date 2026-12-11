@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles.txt
 # Final flat list used by the browser extension.
-# Updated: 2026-12-10 16:54:47 UTC
+# Updated: 2026-12-11 18:16:02 UTC
 # Built from:
 # - blocked_titles_manual.txt
 # - blocked_titles_auto.txt
@@ -1376,7 +1376,7 @@ Dev.D 2009
 Deviance
 Deviant Wife
 Deviation
-Devil in the Flesh
+Devil In The Flesh
 Devotion
 Diakopes stin Ydra
 Dial Love for Murder
@@ -2319,6 +2319,7 @@ Italians and Other Strangers
 Itoshino Half Moon
 Ivone, a Rainha do Pecado
 Iyashi No Yuujo: Nurejita No Mitsu
+Jack+Jill
 Jacky 2020
 Jada Loves Gonzo
 Jailbait
@@ -4557,6 +4558,7 @@ The Final Addiction
 The Fireworks Woman
 The First 9½ Weeks
 The First Amendment
+The First Love
 The First Love That Became My Sister-in-law
 The First Time
 The First Time 2
@@ -5423,9 +5425,9 @@ Young Older Sister-in-Law 2
 Young Older Sister-in-Law 3
 Young Sister
 Young Sister and the Secret Deal
-Young Sister-in-law
-Young Sister-in-law 2
-Young Sister-in-Law 3
+Young Sister In Law
+Young Sister-In-Law 2
+Young Sister-in-law 3
 Young Sister-In-Law 4
 Young Sister-in-Law 5
 Young Sister-in-law: Unbearable Taste - Director's Cut
