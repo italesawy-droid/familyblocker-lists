@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles_auto_genres.txt
 # Genres used by scripts/update_titles.py.
-# Updated: 2026-12-11 18:16:02 UTC
+# Updated: 2026-12-12 16:56:58 UTC
 # Disabled genres are not included here.
 
 Q185529 - pornographic film

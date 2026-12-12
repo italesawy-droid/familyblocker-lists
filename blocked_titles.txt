@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles.txt
 # Final flat list used by the browser extension.
-# Updated: 2026-12-11 18:16:02 UTC
+# Updated: 2026-12-12 16:56:58 UTC
 # Built from:
 # - blocked_titles_manual.txt
 # - blocked_titles_auto.txt
@@ -942,7 +942,7 @@ Blue Film: Estimation
 Blue Film Woman
 Blue Jeans
 Blue Money
-Blue Movie
+Blue movie
 Blue Velvet
 Boarder: Dangerous Cohabitation
 Boarding House
@@ -1376,7 +1376,7 @@ Dev.D 2009
 Deviance
 Deviant Wife
 Deviation
-Devil In The Flesh
+Devil in the Flesh
 Devotion
 Diakopes stin Ydra
 Dial Love for Murder
@@ -2319,6 +2319,7 @@ Italians and Other Strangers
 Itoshino Half Moon
 Ivone, a Rainha do Pecado
 Iyashi No Yuujo: Nurejita No Mitsu
+Jack 'n Jill 2
 Jack+Jill
 Jacky 2020
 Jada Loves Gonzo
@@ -4797,6 +4798,7 @@ The Sextrovert
 The Sexual Challenges of Hercules
 The Sexual Liberation of Anna Lee
 The Silence of Eros
+The Sin Syndicate
 The Sinful Bed
 The Sinful Dwarf
 The Sinful Nuns of Saint Valentine
@@ -5342,7 +5344,7 @@ Women's War: Doggie's Uprising
 Women: Sexual Satisfaction
 Women Who Have Been Tamed
 Women Without Innocence
-Women ... Women
+Women, Women
 Wonder Woman XXX: An Axel Braun Parody
 Wonderland
 Workplace Picnic Goal
@@ -5425,9 +5427,9 @@ Young Older Sister-in-Law 2
 Young Older Sister-in-Law 3
 Young Sister
 Young Sister and the Secret Deal
-Young Sister In Law
-Young Sister-In-Law 2
-Young Sister-in-law 3
+Young Sister-in-law
+Young Sister-in-law 2
+Young Sister-in-Law 3
 Young Sister-In-Law 4
 Young Sister-in-Law 5
 Young Sister-in-law: Unbearable Taste - Director's Cut
