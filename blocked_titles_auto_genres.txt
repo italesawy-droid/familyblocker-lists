@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles_auto_genres.txt
 # Genres used by scripts/update_titles.py.
-# Updated: 2026-12-13 16:07:49 UTC
+# Updated: 2026-12-14 17:34:55 UTC
 # Disabled genres are not included here.
 
 Q185529 - pornographic film
@@ -40,6 +40,7 @@ Q128145862 - gay erotic film
 Q141882848 - heterosexual pornographic film
 Q141410241 - lolicon pornography
 Q81746082 - nudie-cutie
+Q7130449 - panda pornography
 Q125454281 - porn misery
 Q62015757 - pornographic film scene
 Q128155184 - queer erotic film
