@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles.txt
 # Final flat list used by the browser extension.
-# Updated: 2026-12-15 21:47:31 UTC
+# Updated: 2026-12-16 13:30:25 UTC
 # Built from:
 # - blocked_titles_manual.txt
 # - blocked_titles_auto.txt
@@ -446,6 +446,7 @@ A Virgin in the Family
 A Watcher in the Attic
 A Wet Dream on Elm Street
 A Wet Female Employee and Her Boss
+A Wet Marsh
 A Wife's Affair
 A Woman Called Sada Abe
 A Woman in the Mirror
@@ -943,11 +944,12 @@ Blue Film: Estimation
 Blue Film Woman
 Blue Jeans
 Blue Money
-Blue Movie
+Blue movie
 Blue Velvet
 Boarder: Dangerous Cohabitation
 Boarding House
 Boarding House 2
+Boarding House Daughters
 Boarding House Girls
 Boarding House: Hungry Wolves
 Boarding House: Hungry Wolves 2
@@ -1228,6 +1230,7 @@ Cougar Queen: A Tiger King Parody
 Countess Gamiani
 Couple Exchange
 Couple Exchange: Because Your Girlfriend Wants You
+Couple's Exchange Diary
 Couples Camp
 Cousins in Love
 Covert Sex With Female Professor
@@ -1377,7 +1380,8 @@ Dev.D 2009
 Deviance
 Deviant Wife
 Deviation
-Devil in the Flesh
+Deviation of 48 hours
+Devil In The Flesh
 Devotion
 Diakopes stin Ydra
 Dial Love for Murder
@@ -1442,6 +1446,7 @@ Double Anal Sluts
 Double Dare
 Double Feature
 Double Netorare: Otoko 2 × Onna 2 no Yume to Genjitsu
+Double Standard 2: My Sister-in-law Is My Woman
 Down on Abby
 Downfall
 Downtown
@@ -1567,6 +1572,7 @@ Erotic Ghost Story
 Erotic In-Laws
 Erotic Model
 Erotic Nights of the Living Dead
+Erotic Secretary: Amazing Miss Jung
 Erotic Sex Games
 Erotic Sister
 Erotic Stories
@@ -1650,6 +1656,7 @@ Fallo da rigore
 Familie Matuscheck
 Family Bestial Games
 Family Guy: The XXX Parody
+Family Love Affairs
 Family Reconstruction
 Fanny Hill
 Fanny Hill Meets Dr. Erotico
@@ -1778,6 +1785,7 @@ Forbidden Sex : Affair 2
 Forced Entry
 Foster's Home For Imaginary Friends: Bloo Me
 Four Dimensions of Greta
+Foxtrot
 Frank en Eva
 Frankenstein: Italian Style
 Frat House Cream
@@ -2036,6 +2044,7 @@ Her & Him
 Her Affair
 Her and She and Him
 Her Deep Love Affair - Director's Cut
+Her First Love
 Her Hardcore - Uncensored
 Her Hot Wet Secret
 Her Last Fling
@@ -2200,6 +2209,7 @@ I predatori delle Antille
 I Think I'll Teach You
 I Thought About You
 I Want to Be Like the Main Character in a Novel
+I Will Lend You My Lover
 Ich – Ein Groupie
 Ichijo's Wet Lust
 Icon 2007
@@ -2516,6 +2526,7 @@ Laß jucken, Kumpel 3. Teil - Maloche, Bier und Bett
 Laß jucken, Kumpel 5: Der Kumpel läßt das Jucken nicht
 Last Cabaret
 Last Couple
+Last Love
 Last Orgy of the Third Reich
 Last Sex and Love
 Last Summer
@@ -2524,6 +2535,7 @@ Late Spring
 Latex 1995
 Laura 1979
 Laura 1980
+Lawyer's Complete Sexual Enslavement
 Layanam
 Layout
 Le Avventure di Monella e la sua famiglia
@@ -2700,6 +2712,7 @@ Lovely Chubby
 Lovely Orica
 Lover 1982
 Lover 2005
+Lover - 2015
 Lover Boy
 Lover: Friend's Daughter
 Lover: My Wife's Man
@@ -2885,6 +2898,7 @@ Misty's Secret
 Mitchaku shidô: Oshieteageru
 Mixed Living
 Moan 1999
+Model Min-jeong's Brilliant Technique
 Model's Sexual Desire
 Modern Female Ninja: Flesh Hell
 Mokkori mangekyō: Yokujō shita gonin no onna-tachi
@@ -2938,6 +2952,7 @@ Mother-daughter sex exchange
 Mother-in-Law, I'm Coming
 Mother-in-law in Love With Son-in-law 4
 Mother-in-law Love
+Mother-in-law's Daughter
 Mother-in-law's Introduction
 Mother-in-law's Love
 Mother-in-law's temptation
@@ -3020,6 +3035,7 @@ My Friend's Sister 4
 My Friend's Two Mothers
 My Friend's Wife
 My Friend's Wife 2
+My Friend's Wife - 2020
 My Friends Wife: May I Touch it
 My Girlfriend 2
 My Girlfriend Is 20 Year Old
@@ -3111,6 +3127,7 @@ Natalie
 National Sexuality Management Committee
 Naughty Coeds
 Naughty Girlfriend
+Naughty Married Couple's Sex Life
 Naughty Novelist
 Naughty Reunion
 Nazi Love Camp 27
@@ -3320,6 +3337,7 @@ Orgy World 7
 Oriental Blue
 Oriental Night
 Oriental Vixen
+Origin of Monogamy
 Original Sinful Affairs
 Oryu's Passion: Bondage Skin
 Osenchi sakaba: Kimi mo nureru machikado
@@ -3363,6 +3381,7 @@ Patrizia
 Paula-Paula
 Pavlov's Dog
 Pay For Sex
+Peak Sexual Desire: Blushing Pink Mature Women
 Pee-Wee's XXX Adventure: A Porn Parody
 Peeping Tom
 Penelope Pulls It Off
@@ -3435,6 +3454,7 @@ Plum Blossom
 Plush 2013
 Poetics for Tramps
 Poison
+Polygamy
 Poolside Pounding
 Poppea: A Prostitute in Service of the Emperor
 Poppea's Hot Nights
@@ -3514,6 +3534,7 @@ Private Tutor Advanced Course
 Private Video Magazine 20
 Privè 2002
 Professor Marston & The Wonder Women
+Professor's Double Life
 Programmed for Pleasure
 Project GoGo Boy
 Project X
@@ -3756,6 +3777,7 @@ Scandalo on line all'università
 Scared Stiff
 Scarlet Innocence
 Scarlet Prostitute: Stabbing
+Scent of My Sister-in-law
 Scent of Passion
 School for Lovers
 School for Sex
@@ -3792,6 +3814,7 @@ Season of Perversion
 Second Chances
 Second Coming of Eva
 Second Mother 2
+Second Shoot
 Secret: A Wife's Man
 Secret Atelier
 Secret Desires of Young Girls
@@ -3865,6 +3888,7 @@ Sex, Demons and Death
 Sex Demons: Ghosts Obsessed With Sex
 Sex Detective Hatenashi
 Sex Detective Nana: The Phantom of the Sauna
+Sex Diary of a Married Couple
 Sex Doll: Her Temperature
 Sex Door Neighbors
 Sex Dreams Report
@@ -3929,6 +3953,7 @@ Sex Trek III: The Wrath of Bob
 Sex Trek: The Man Eater
 Sex Trek: Where No Man Has Cum Before
 Sex way
+Sex Witch
 Sex with a Stranger
 Sex with Covid-19
 Sex World
@@ -4364,6 +4389,7 @@ Taste 2
 Taste 2014
 Taste of a Sexy Affair - Director's Cut
 Taste of Adultery
+Taste of an Adult BJ
 Taste of Life
 Taste of Money
 Taste of the Three Neighborhood Women
@@ -4373,6 +4399,7 @@ Tasty Brother
 Tasty Chicken and Sex
 Tasty Encounter
 Tasty Massage
+Tasty Movie
 Tasty Seduction
 Tasty Sex and Fairy
 Tasty Sex and Female Soldier
@@ -5212,6 +5239,7 @@ Viva Vanessa
 Vixen!
 Voglia di guardare
 Voluptés particulières
+Voluptuous Beauty That Ignites Sexual Desire
 Voluptuous Vixens
 Voodoo Dollz
 Voodoo Passion
@@ -5304,6 +5332,7 @@ Wife's Mom 2
 Wife's Obsession With Checking Underwear
 Wife's Pretty Daughter
 Wife's Question
+Wife's Room: Would You Like to Come Into My Room?
 Wife's Sisters
 Wife's Sponsor
 Wife's Taste
@@ -5350,7 +5379,7 @@ Women's War: Doggie's Uprising
 Women: Sexual Satisfaction
 Women Who Have Been Tamed
 Women Without Innocence
-Women, Women
+Women ... Women
 Wonder Woman XXX: An Axel Braun Parody
 Wonderland
 Workplace Picnic Goal
@@ -5406,6 +5435,7 @@ Young Girl
 Young Girls in Ecstasy
 Young Girls Like it Hot, Housewives Even Hotter
 Young Hole
+Young House Servant
 Young Husband Young Daddy
 Young-ja in Her Prime in 1987
 Young Lady
@@ -5433,10 +5463,10 @@ Young Older Sister-in-Law 2
 Young Older Sister-in-Law 3
 Young Sister
 Young Sister and the Secret Deal
-Young Sister-in-law
-Young Sister-in-law 2
-Young Sister-in-Law 3
-Young Sister-In-Law 4
+Young Sister In Law
+Young Sister-In-Law 2
+Young Sister-in-law 3
+Young Sister In Law 4
 Young Sister-in-Law 5
 Young Sister-in-law: Unbearable Taste - Director's Cut
 Young Specialist
