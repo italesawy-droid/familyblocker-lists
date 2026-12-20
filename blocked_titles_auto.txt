@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles_auto.txt
 # Auto-generated flat automatic titles.
-# Updated: 2026-12-19 07:58:02 UTC
+# Updated: 2026-12-20 08:14:59 UTC
 # Do not edit manually. Use blocked_titles_manual.txt, blocked_titles_allowlist.txt, or blocked_genres_disabled.txt.
 
 1-900 1994
@@ -475,6 +475,7 @@ Barefoot Confidential
 Barely Legal 1
 Barely Legal 174: Pop Stars
 Barley Field In Sam-Bak Valley
+Basic Instinct
 Basic Instinct 2
 Bat Pussy
 BatfXXX: Dark Night Parody
@@ -666,7 +667,7 @@ Blue Film Woman
 Blue Is the Warmest Colour
 Blue Jeans
 Blue Money
-Blue movie
+Blue Movie
 Blue Velvet
 Boarder: Dangerous Cohabitation
 Boarding House
@@ -1115,7 +1116,7 @@ Deviance
 Deviant Wife
 Deviation
 Deviation of 48 hours
-Devil in the Flesh
+Devil In The Flesh
 Devotion
 Diakopes stin Ydra
 Dial Love for Murder
@@ -2313,6 +2314,7 @@ Le Sexe qui parle
 Le Sourire Vertical
 Léa 2011
 Leave Me Alone
+Leaving Las Vegas
 Lebanon
 Lecherous Older Sister
 Lee Chaedam's G-Spot
@@ -3788,6 +3790,7 @@ Shimoneta trio: Madonna o nerae
 Shining Modern History
 Shirts Up Knickers Down
 Shitty Shitty Bang Bang
+Shivers
 Shock 1995
 Shock! Eating
 Shock! Giving Back
@@ -5180,7 +5183,7 @@ Women's War: Doggie's Uprising
 Women: Sexual Satisfaction
 Women Who Have Been Tamed
 Women Without Innocence
-Women ... Women
+Women, Women
 Wonder Woman XXX: An Axel Braun Parody
 Wonderland
 Workplace Picnic Goal
@@ -5267,8 +5270,8 @@ Young Sister
 Young Sister and the Secret Deal
 Young Sister In Law
 Young Sister-in-law 2
-Young Sister-in-law 3
-Young Sister In Law 4
+Young Sister-in-Law 3
+Young Sister-In-Law 4
 Young Sister-in-Law 5
 Young Sister-in-law: Unbearable Taste - Director's Cut
 Young Specialist
