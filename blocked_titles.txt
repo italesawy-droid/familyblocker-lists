@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles.txt
 # Final flat list used by the browser extension.
-# Updated: 2026-12-23 08:52:24 UTC
+# Updated: 2026-12-24 08:54:57 UTC
 # Built from:
 # - blocked_titles_manual.txt
 # - blocked_titles_auto.txt
@@ -1386,7 +1386,7 @@ Deviance
 Deviant Wife
 Deviation
 Deviation of 48 hours
-Devil in the Flesh
+Devil In The Flesh
 Devotion
 Diakopes stin Ydra
 Dial Love for Murder
@@ -2682,7 +2682,7 @@ Love Between Teachers and Students
 Love Bites
 Love Camp
 Love Chain
-Love Clinique
+Love Clinic
 Love Copyright
 Love Dogs
 Love Emergency
@@ -5391,7 +5391,7 @@ Women's War: Doggie's Uprising
 Women: Sexual Satisfaction
 Women Who Have Been Tamed
 Women Without Innocence
-Women ... Women
+Women, Women
 Wonder Woman XXX: An Axel Braun Parody
 Wonderland
 Workplace Picnic Goal
@@ -5476,9 +5476,9 @@ Young Older Sister-in-Law 3
 Young Sister
 Young Sister and the Secret Deal
 Young Sister In Law
-Young Sister-In-Law 2
-Young Sister-in-Law 3
-Young Sister In Law 4
+Young Sister-in-law 2
+Young Sister-in-law 3
+Young Sister-In-Law 4
 Young Sister-in-Law 5
 Young Sister-in-law: Unbearable Taste - Director's Cut
 Young Specialist
