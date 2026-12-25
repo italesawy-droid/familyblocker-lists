@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles.txt
 # Final flat list used by the browser extension.
-# Updated: 2026-12-24 08:54:57 UTC
+# Updated: 2026-12-25 09:04:17 UTC
 # Built from:
 # - blocked_titles_manual.txt
 # - blocked_titles_auto.txt
@@ -946,7 +946,7 @@ Blue Film: Estimation
 Blue Film Woman
 Blue Jeans
 Blue Money
-Blue Movie
+Blue movie
 Blue Velvet
 Boarder: Dangerous Cohabitation
 Boarding House
@@ -4446,6 +4446,7 @@ Teenage Soap 3
 Teenage Tramp
 Teenager-Report
 Telefantasy
+Tell Them Johnny Wadd Is Here
 Temptation of Eve: Good Wife
 Temptation of Mother-in-Law
 Temptation of the Housekeeper
@@ -4707,6 +4708,7 @@ The Lord of the G-Strings: The Femaleship of the String
 The Love Affair of the Spring and Four Months
 The Love Box
 The Love Garden
+The Love Spectrum
 The Loves of Cynthia
 The Loves of Lady Chatterley
 The Lustful Turk
@@ -5391,7 +5393,7 @@ Women's War: Doggie's Uprising
 Women: Sexual Satisfaction
 Women Who Have Been Tamed
 Women Without Innocence
-Women, Women
+Women ... Women
 Wonder Woman XXX: An Axel Braun Parody
 Wonderland
 Workplace Picnic Goal
