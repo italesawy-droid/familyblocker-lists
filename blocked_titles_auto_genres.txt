@@ -1,6 +1,6 @@
 # FamilyBlocker blocked_titles_auto_genres.txt
 # Genres used by scripts/update_titles.py.
-# Updated: 2026-12-25 09:04:17 UTC
+# Updated: 2026-12-26 08:43:03 UTC
 # Disabled genres are not included here.
 
 Q185529 - pornographic film
@@ -18,26 +18,41 @@ Q128145358 - gay pornographic film
 Q125719481 - lesbian pornographic film
 Q114051112 - POV pornographic film
 Q48743992 - gay pornographic video
+Q109423347 - Q109423347
 Q5969904 - Q5969904
 Q3461143 - BDSM-themed film
 Q84041 - Bavarian porn
+Q845159 - Boys' Love game
 Q3684597 - Commedia erotica familiare
 Q124391280 - Danish sex documentary film
 Q128151033 - LGBT erotic film
 Q123851043 - LGBTQ pornographic film
+Q11349807 - Ladies comic
+Q135010484 - Lover-in-Law
 Q123011518 - Malayalam softcore pornography
 Q1412580 - Pinky Violence
 Q20965835 - adult video in Japan
+Q18655723 - bara
 Q140380310 - bisexual pornographic film
 Q4373044 - cartoon pornography
 Q931552 - celebrity sex tape
 Q10505214 - comedy porn film
+Q84322930 - denpa
 Q85877822 - dōjin AV
+Q1046788 - eroge
+Q139558361 - erotic romance anime and manga
 Q109733294 - erotic thriller film
 Q138020407 - fetish film
 Q3318957 - furry porn
 Q128145862 - gay erotic film
+Q172067 - hentai
+Q21997246 - hentai manga
 Q141882848 - heterosexual pornographic film
+Q84322932 - horror eroge
+Q309227 - lolicon
+Q138832508 - lolicon anime
+Q138828333 - lolicon anime and manga
+Q133256782 - lolicon manga
 Q141410241 - lolicon pornography
 Q81746082 - nudie-cutie
 Q7130449 - panda pornography
@@ -45,10 +60,13 @@ Q125454281 - porn misery
 Q62015757 - pornographic film scene
 Q128155184 - queer erotic film
 Q128150456 - queer porn film
+Q12959682 - ryona
 Q138807680 - sex comedy anime and manga
 Q109653402 - sex horror film
 Q2145099 - sex report film
 Q97016664 - sex tape
 Q141533770 - shotacon pornography
 Q20649407 - stag film
+Q668312 - tentacle erotica
+Q135010432 - tentacle rape
 Q142087991 - virtual reality pornographic film
